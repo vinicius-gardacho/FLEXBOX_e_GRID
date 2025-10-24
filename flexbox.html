@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox - Conceitos e Aplicação</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="flexbox.css">
+</head>
+<body>
+    <header>
+    <h1>FLEXBOX</h1>
+    <nav>
+        <a href="index.html">⬅ Voltar ao Hub</a>
+    </nav>
+    </header>
+
+<main>
+    <section>
+        <h2>O que é Flexbox?</h2>
+        <p>
+        O Flexbox (Flexible Box Layout) é um modelo de layout do CSS criado para
+        alinhar e distribuir elementos dentro de um contêiner, mesmo quando o tamanho
+        dos itens é desconhecido ou dinâmico.
+        </p>
+    </section>
+
+    <section>
+        <h2>Estrutura básica</h2>
+        <pre><code>
+.container {
+    display: flex;
+}
+        </code></pre>
+        <p>
+        Ao definir <code>display: flex;</code> no elemento pai, todos os filhos passam
+        a se comportar como itens flexíveis.
+        </p>
+    </section>
+
+    <section>
+        <h2>Propriedades principais</h2>
+        <ul>
+        <li><b>justify-content</b> → Alinha os itens no eixo principal (horizontal por padrão).</li>
+        <li><b>align-items</b> → Alinha os itens no eixo cruzado (vertical por padrão).</li>
+        <li><b>flex-direction</b> → Define a direção dos itens (row, column, etc).</li>
+        <li><b>flex-wrap</b> → Permite que os itens quebrem linha.</li>
+        <li><b>align-content</b> → Alinha as linhas do conteúdo quando há múltiplas linhas.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Exemplo prático</h2>
+<pre><code>
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 200px;
+    background: rgba(255,255,255,0.05);
+}
+
+.item {
+    background: #00d8ff;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+</code></pre>
+    <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+    </section>
+
+    <section>
+        <h2>Quando usar?</h2>
+        <p> Use Flexbox quando você precisar alinhar elementos em uma dimensão (linha ou coluna). Para layouts bidimensionais, o ideal é o CSS Grid.</p>
+    </section>
+</main>
+    <footer>
+        <p>Desenvolvido Vinicius Gardacho — © 2025</p>
+    </footer>
+</body>
+</html>

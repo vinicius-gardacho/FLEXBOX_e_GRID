@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid - Layout com Linhas e Colunas</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+    <header>
+        <h1>GRID</h1>
+        <nav>
+            <a href="index.html">⬅ Voltar ao Hub</a>
+        </nav>
+    </header>
+
+    <main>
+    <section>
+        <h2>O que é CSS Grid?</h2>
+            <p>O CSS Grid Layout é um sistema de layout **bidimensional** que permite criar grades de linhas e colunas, controlando com precisão o posicionamento dos elementos.</p>
+    </section>
+    <section>
+        <h2>Estrutura básica</h2>
+<pre><code>
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 10px;
+}
+</code></pre>
+        <p> O container com <code>display: grid</code> cria uma grade, e as propriedades <code>grid-template-columns</code> e <code>grid-template-rows</code> definem como ela será dividida.</p>
+    </section>
+    <section>
+        <h2>Propriedades importantes</h2>
+        <ul>
+            <li><b>grid-template-columns / rows</b> → Define o número e tamanho das colunas e linhas.</li>
+            <li><b>gap</b> → Espaçamento entre os itens da grade.</li>
+            <li><b>grid-column / grid-row</b> → Define onde o item começa e termina.</li>
+            <li><b>justify-items / align-items</b> → Alinhamento interno dos itens.</li>
+            <li><b>grid-area</b> → Nomeia e posiciona áreas da grade.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Exemplo prático</h2>
+<pre><code>
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.item {
+    background: #2196F3;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+</code></pre>
+        <div class="container" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+            <div class="item">Item 5</div>
+            <div class="item">Item 6</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Quando usar?</h2>
+        <p> Utilize o CSS Grid quando o layout exigir controle sobre linhas e colunas, ideal para estruturas de páginas completas, dashboards ou galerias.</p>
+    </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido Vinicius Gardacho — © 2025</p>
+    </footer>
+</body>
+</html>
